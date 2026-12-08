@@ -2,6 +2,10 @@
 
 # Laravel Rust Matomo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-matomo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-matomo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-matomo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-matomo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-matomo?style=flat-square)](LICENSE.md)
+
 [Matomo tracking code](https://matomo.org) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-matomo](https://github.com/jeffersongoncalves/laravel-matomo). The settings live in the same `settings` rows (group `matomo`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
